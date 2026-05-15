@@ -57,5 +57,5 @@ Smart Lab Equipment Booking System
 10.Database :
     MongoDB was used as the database system to store booking information securely and efficiently.
 
-11.Author :
-    Your Name
+
+2022/ICT/120
